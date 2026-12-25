@@ -30,7 +30,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: Jeanwrld/omega-core
-          token: ${{ secrets.GH_CORE_TOKEN }}
+          ssh-key: ${{ secrets.CORE_DEPLOY_TOKEN }}
           path: core
 
       - name: Mark workspace as safe for git
