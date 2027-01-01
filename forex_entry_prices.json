@@ -12,17 +12,17 @@
     "size": 0.0395,
     "atr_raw": 0.1706131181900315
   },
-  "USDJPY_20270101_0926": {
+  "USDJPY_20270101_1758": {
     "pair": "USD/JPY",
     "signal": "BUY",
-    "prob_up": 0.5728,
-    "prob_down": 0.4272,
-    "confidence": 0.5728,
-    "entry_price": 163.00043,
-    "datetime": "2027-01-01 09:00",
+    "prob_up": 0.6133,
+    "prob_down": 0.3867,
+    "confidence": 0.6133,
+    "entry_price": 162.96522,
+    "datetime": "2027-01-01 17:00",
     "threshold": 0.57,
     "regime": "HV-TREND",
     "size": 0.05,
-    "atr_raw": 0.17230830938295322
+    "atr_raw": 0.14557456740633715
   }
 }
